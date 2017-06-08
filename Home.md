@@ -10,6 +10,8 @@ Let UE acts as a hot spot and PC_B connects to UE via Wifi. PC_B requests PC_A t
 ![net](https://github.com/docooler/goIperf/blob/master/net.png)
 
 Monitor traffic by graph on webpage on whichever PC that could access ordered website. And we could check traffic of several UEs at the same time.
+![monitor](https://github.com/docooler/goIperf/blob/master/Picture1.png)
+
 
 
 
